@@ -634,8 +634,9 @@ tehMarbutagoal-ar.fina = hehgoal-ar.fina + _dot2h@above
 #uHamzaabove-ar.fina = waw-ar.fina + _hamzaDamma.filled@above
 u-ar = waw-ar + _damma.filled@above | 06C7
 u-ar.fina = waw-ar.fina + _damma.filled@above
-wawring-ar = waw-ar + _ring@ring | 06C4
-wawring-ar.fina = waw-ar.fina + _ring@ring
+# 2026 Shape of glyph changed so we don't use components
+# wawring-ar = waw-ar + _ring@ring | 06C4
+# wawring-ar.fina = waw-ar.fina + _ring@ring
 wawTwodots-ar = waw-ar + _dot2h@above | 06CA
 wawTwodots-ar.fina = waw-ar.fina + _dot2h@above
 wawDotabove-ar = waw-ar + _dot1@above | 06CF
@@ -872,34 +873,34 @@ yehTwodotsbelowNoonabove-ar.init = behDotless-ar.init + _noon@above + _dot2h@beh
 # --- END --- ABS-2373 new batch of 110 composites
 
 # --- START --- ABS-2786 Add new batch of 16 composites / rreh-ar.shrtail might need RSB adjustment
-zain-ar.shrtail = reh-ar.shrtail + _dot1@above
-zain-ar.fina.shrtail = reh-ar.fina.shrtail + _dot1@above
-rreh-ar.shrtail = reh-ar.shrtail + _tah@above
-rreh-ar.fina.shrtail = reh-ar.fina.shrtail + _tah@above
-rehRing-ar.shrtail = reh-ar.shrtail + _ring@ring
-rehRing-ar.fina.shrtail = reh-ar.fina.shrtail + _ring@ring
-rehFourdots-ar.shrtail = reh-ar.shrtail + _dot4@above
-rehFourdots-ar.fina.shrtail = reh-ar.fina.shrtail + _dot4@above
-rehVinvertedabove-ar.shrtail = reh-ar.shrtail + _invSmallV@above
-rehVinvertedabove-ar.fina.shrtail = reh-ar.fina.shrtail + _invSmallV@above
-rehHamzaabove-ar.shrtail = reh-ar.shrtail + _hamza@above
-rehHamzaabove-ar.fina.shrtail = reh-ar.fina.shrtail + _hamza@above
-wawHamzaabove-ar.shrtail = waw-ar.shrtail + _hamza@above
-wawHamzaabove-ar.fina.shrtail = waw-ar.fina.shrtail + _hamza@above
-oe-ar.shrtail = waw-ar.shrtail + _smallV@above
-oe-ar.fina.shrtail = waw-ar.fina.shrtail + _smallV@above
+# zain-ar.shrtail = reh-ar.shrtail + _dot1@above
+# zain-ar.fina.shrtail = reh-ar.fina.shrtail + _dot1@above
+# rreh-ar.shrtail = reh-ar.shrtail + _tah@above
+# rreh-ar.fina.shrtail = reh-ar.fina.shrtail + _tah@above
+# rehRing-ar.shrtail = reh-ar.shrtail + _ring@ring
+# rehRing-ar.fina.shrtail = reh-ar.fina.shrtail + _ring@ring
+# rehFourdots-ar.shrtail = reh-ar.shrtail + _dot4@above
+# rehFourdots-ar.fina.shrtail = reh-ar.fina.shrtail + _dot4@above
+# rehVinvertedabove-ar.shrtail = reh-ar.shrtail + _invSmallV@above
+# rehVinvertedabove-ar.fina.shrtail = reh-ar.fina.shrtail + _invSmallV@above
+# rehHamzaabove-ar.shrtail = reh-ar.shrtail + _hamza@above
+# rehHamzaabove-ar.fina.shrtail = reh-ar.fina.shrtail + _hamza@above
+# wawHamzaabove-ar.shrtail = waw-ar.shrtail + _hamza@above
+# wawHamzaabove-ar.fina.shrtail = waw-ar.fina.shrtail + _hamza@above
+# oe-ar.shrtail = waw-ar.shrtail + _smallV@above
+# oe-ar.fina.shrtail = waw-ar.fina.shrtail + _smallV@above
 # --- END --- ABS-2786 new batch of 16 composites
 
 # --- START --- ABS-2847
-noonVinvertedabove-ar = noonghunna-ar + _hat@above | 0889
-noonVinvertedabove-ar.fina = noonghunna-ar.fina + _hat@above
-noonVinvertedabove-ar.medi = behDotless-ar.medi + _hat@above
-noonVinvertedabove-ar.init = behDotless-ar.init + _hat@above
+noonVinvertedabove-ar = noonghunna-ar + _invSmallV@above | 0889
+noonVinvertedabove-ar.fina = noonghunna-ar.fina + _invSmallV@above
+noonVinvertedabove-ar.medi = behDotless-ar.medi + _invSmallV@above
+noonVinvertedabove-ar.init = behDotless-ar.init + _invSmallV@above
 
-hahVinvertedbelow-ar = hah-ar + _hat@center | 088A
-hahVinvertedbelow-ar.fina = hah-ar.fina + _hat@center
-hahVinvertedbelow-ar.medi = hah-ar.medi + _hat@below
-hahVinvertedbelow-ar.init = hah-ar.init + _hat@below
+hahVinvertedbelow-ar = hah-ar + _invSmallV@center | 088A
+hahVinvertedbelow-ar.fina = hah-ar.fina + _invSmallV@center
+hahVinvertedbelow-ar.medi = hah-ar.medi + _invSmallV@below
+hahVinvertedbelow-ar.init = hah-ar.init + _invSmallV@below
 
 tahDotbelow-ar = tah-ar + _dot1@below | 088B
 tahDotbelow-ar.fina = tah-ar.fina + _dot1@below

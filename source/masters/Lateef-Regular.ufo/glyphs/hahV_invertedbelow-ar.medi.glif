@@ -6,12 +6,12 @@
   <anchor x="275" y="-344" name="diaB"/>
   <outline>
     <component base="hah-ar.medi"/>
-    <component base="_invSmallV" xOffset="406" yOffset="-201"/>
+    <component base="_invSmallV" xOffset="354" yOffset="-228"/>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.98,0.36,0.67,1</string>
+      <string>0,0.67,0.91,1</string>
     </dict>
   </lib>
 </glyph>

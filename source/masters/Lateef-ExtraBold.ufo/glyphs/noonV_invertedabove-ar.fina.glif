@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="noonVinvertedabove-ar.fina" format="2">
   <advance width="927"/>
-  <anchor x="176" y="690" name="alefUnused"/>
+  <anchor x="231" y="402" name="alefUnused"/>
   <anchor x="428" y="783" name="diaA"/>
   <anchor x="230" y="-532" name="diaB"/>
   <outline>
     <component base="noonghunna-ar.fina"/>
-    <component base="_invSmallV" xOffset="436" yOffset="559"/>
+    <component base="_invSmallV" xOffset="385" yOffset="355"/>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.98,0.36,0.67,1</string>
+      <string>0,0.67,0.91,1</string>
     </dict>
   </lib>
 </glyph>

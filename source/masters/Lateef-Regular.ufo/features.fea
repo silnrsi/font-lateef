@@ -1384,8 +1384,8 @@ markClass [hahabove-ar lamAlefabove-ar meemStopabove-ar] <anchor 0 979> @_diaA;
 markClass [halfmaddaovermadda-ar madda-ar maddadoubled-ar pepet-ar] <anchor 0 1094> @_diaA;
 markClass [hamza_damma-ar hamza_damma-ar.filled hamza_fatha-ar hamzaabove-ar] <anchor 0 673> @_diaA;
 markClass hamza_damma-ar.short <anchor 0 948> @_diaA;
-markClass hamza_kasra-ar <anchor 78 650> @_diaA;
-markClass hamza_kasratan-ar <anchor 21 557> @_diaA;
+markClass hamza_kasra-ar <anchor 98 740> @_diaA;
+markClass hamza_kasratan-ar <anchor 26 682> @_diaA;
 markClass hamzaabove-ar.kasLow <anchor -16 -212> @_diaA;
 markClass hehabove-ar <anchor 395 939> @_diaA;
 markClass highwaw-ar <anchor 0 807> @_diaA;
@@ -3724,7 +3724,7 @@ feature liga {
     # Same for latin & arabic:
     lookup ShaddaKasraLigatures;
     # Must execute after language-specific CALTs and cv62
-    lookup _HamzaKasraLigatures;
+    lookup HamzaKasraLigatures;
     # Must execute after cv63
     lookup ComposeLowHamzaAbove;
     # Must execute after HamzaKasraLigatures

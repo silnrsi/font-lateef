@@ -7,13 +7,12 @@
   <anchor x="621" y="-668" name="diaB"/>
   <outline>
     <component base="tah-ar"/>
-    <component base="_dot1" xOffset="620" yOffset="-480"/>
-    <component base="_dot1" xOffset="620" yOffset="-290"/>
+    <component base="_dot2v" xOffset="621" yOffset="-382"/>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.98,0.36,0.67,1</string>
+      <string>0,0.67,0.91,1</string>
     </dict>
   </lib>
 </glyph>

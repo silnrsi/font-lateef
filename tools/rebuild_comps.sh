@@ -37,7 +37,7 @@ build_one() {
 		-p scrlevel=w \
 		--noflatten \
 		--colors="leave,g_cyan,g_pink" \
-		--remove '_?(above|aboveLeft|below|center|ring|through)$' \
+		--remove '_?(above|aboveLeft|below|center|ring|through|attBottom|attBottomRight|attLeftMid|attRtMid|attTop|attTopRight|diaO|temp_diaA_alefO)$' \
 		--preserve 'dia[AB]|alef$' \
 		-i "$COMP_DEFS" "$SOURCE_UFO" "$TARGET_UFO"
 	echo

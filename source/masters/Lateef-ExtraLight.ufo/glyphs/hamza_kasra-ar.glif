@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="hamza_kasra-ar" format="2">
-  <anchor x="248" y="620" name="_diaA"/>
+  <anchor x="278" y="770" name="_diaA"/>
   <anchor x="131" y="1334" name="diaA"/>
   <outline>
-    <component base="fatha-ar" xOffset="67" yOffset="-370"/>
+    <component base="fatha-ar" xOffset="77" yOffset="-310"/>
     <component base="hamzaabove-ar" xOffset="42" yOffset="244"/>
   </outline>
 </glyph>
