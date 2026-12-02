@@ -3,7 +3,7 @@
   <anchor x="31" y="707" name="_diaA"/>
   <anchor x="-85" y="1430" name="diaA"/>
   <outline>
-    <component base="_hamza" xOffset="25" yOffset="1144"/>
     <component base="kasratan-ar" xOffset="9" yOffset="1450"/>
+    <component base="hamzaabove-ar" xOffset="-170" yOffset="347"/>
   </outline>
 </glyph>
