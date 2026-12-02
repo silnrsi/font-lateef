@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="hamza_kasra-ar" format="2">
-  <anchor x="278" y="770" name="_diaA"/>
+  <anchor x="263" y="806" name="_diaA"/>
   <anchor x="131" y="1334" name="diaA"/>
   <outline>
     <component base="fatha-ar" xOffset="77" yOffset="-310"/>
